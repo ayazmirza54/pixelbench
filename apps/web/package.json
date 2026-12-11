@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc -b",
-    "build:static": "tsc -b && vite build --mode static && node -e \"require('fs').copyFileSync('vercel.static.json','dist/vercel.json')\""
+    "build:static": "tsc -b && vite build --mode static && node -e \"require('fs').copyFileSync('vercel.static.json','dist/vercel.json')\"",
+    "deploy:vercel": "npm run build:static && npx --yes vercel link --yes --project pixelbench --cwd dist && npx --yes vercel deploy --prod --yes --cwd dist"
   },
   "dependencies": {
     "@fontsource/instrument-serif": "^5.3.1",

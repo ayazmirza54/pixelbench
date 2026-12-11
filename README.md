@@ -54,6 +54,17 @@ docker compose up --build          # http://127.0.0.1:8000
 The image re-renders the reference screenshots at build time so scores are comparable across machines that
 use the same image.
 
+## Public snapshot on Vercel
+
+Live: https://pixelbench-weld.vercel.app (read-only; the results shown are mock harness-validation runs).
+
+Vercel can't run the backend (Chromium, PyTorch, long jobs), so the hosted site is a static snapshot:
+
+```bash
+pixelbench export-static                 # writes apps/web/public/snapshot (git-ignored)
+cd apps/web && npm run deploy:vercel     # static build + vercel deploy --prod (needs `npx vercel login`)
+```
+
 ## CLI
 
 ```bash
