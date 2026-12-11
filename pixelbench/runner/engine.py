@@ -29,7 +29,7 @@ from pixelbench.sandbox import Renderer, dynamic_checks, is_rejected, screenshot
 from pixelbench.schemas import Challenge, GenerationRequest, Mode, RunRequest
 from pixelbench.storage.db import Result, Run, RunLog, now, session
 
-FREE_PROVIDERS = {"mock", "ollama"}
+FREE_PROVIDERS = {"mock", "ollama", "claude-code"}  # claude-code uses plan limits, not per-token billing
 _CANCEL: dict[str, tuple[asyncio.AbstractEventLoop | None, asyncio.Event]] = {}
 
 

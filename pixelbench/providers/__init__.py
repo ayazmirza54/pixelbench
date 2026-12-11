@@ -9,6 +9,7 @@ from typing import Any
 from pixelbench.schemas import GenerationRequest, GenerationResponse, ModelConfig
 
 from .anthropic_provider import AnthropicProvider
+from .claude_code_provider import ClaudeCodeProvider
 from .base import Provider, ProviderError, compute_cost, get_secret, price_for, set_secret
 from .http_providers import GeminiProvider, OllamaProvider, OpenAICompatibleProvider, OpenAIChatProvider, OpenRouterProvider
 from .mock import MOCK_MODELS, MockProvider
@@ -50,7 +51,7 @@ class LiteLLMProvider(Provider):
 
 
 PROVIDERS: dict[str, type[Provider]] = {
-    p.name: p for p in (MockProvider, OpenAIChatProvider, AnthropicProvider, GeminiProvider, OpenRouterProvider,
+    p.name: p for p in (MockProvider, OpenAIChatProvider, AnthropicProvider, ClaudeCodeProvider, GeminiProvider, OpenRouterProvider,
                         OpenAICompatibleProvider, OllamaProvider, LiteLLMProvider)
 }
 
