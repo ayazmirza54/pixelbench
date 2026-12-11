@@ -228,6 +228,8 @@ class BenchmarkRunner:
                 last = e
                 if not e.retryable:
                     raise
+            except Exception as e:  # noqa: BLE001 - an adapter bug must fail this item, not the whole run
+                raise ProviderError(f"{type(e).__name__}: {e}"[:400], kind="infra") from e
             if attempt < cfg.max_retries:
                 delay = 0 if self.provider.is_mock else min(60, 2 ** attempt * 3 + random.random())
                 self.log(f"retrying after error ({last}); attempt {attempt + 2}/{cfg.max_retries + 1} in {delay:.0f}s", "warn")

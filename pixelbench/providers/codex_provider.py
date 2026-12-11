@@ -58,11 +58,12 @@ class CodexProvider(Provider):
         labels = req.image_labels or [""] * len(req.images)
         listing = "\n".join(f"- Image {i + 1}: {lab or 'screenshot'}" for i, lab in enumerate(labels))
         prompt = (f"{req.system}\n\n" if req.system else "") + (f"Attached images, in order:\n{listing}\n\n" if req.images else "") + req.prompt
-        with tempfile.TemporaryDirectory(prefix="pixelbench-codex-") as td:
+        with tempfile.TemporaryDirectory(prefix="pixelbench-codex-", ignore_cleanup_errors=True) as td:  # codex may still hold files
             work = Path(td) / "work"  # empty working dir; images live outside it
             work.mkdir()
             args = [exe, "exec", "--json", "--ephemeral", "--skip-git-repo-check", "--ignore-user-config", "--ignore-rules",
-                    "-s", "read-only", "-C", str(work), "-m", self.cfg.model, "-o", str(Path(td) / "last.txt")]
+                    "-s", "read-only", "-c", 'approval_policy="never"',  # headless: never wait for approval
+                    "-C", str(work), "-m", self.cfg.model, "-o", str(Path(td) / "last.txt")]
             effort = (self.cfg.reasoning or {}).get("effort")
             if effort:
                 args += ["-c", f"model_reasoning_effort={effort}"]

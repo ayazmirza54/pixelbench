@@ -44,6 +44,7 @@ def test_success_parses_agent_message_and_usage(monkeypatch):
     assert resp.text.startswith("```html") and resp.input_tokens == 900 and resp.output_tokens == 300 and resp.cost_usd is None
     args = seen["args"]
     assert {"--ephemeral", "--ignore-user-config", "--ignore-rules"} <= set(args) and args[args.index("-s") + 1] == "read-only"
+    assert 'approval_policy="never"' in args
     assert seen["images_exist"] == [True, True] and args[-1] == "-"
     assert seen["stdin"].startswith("SYS") and "Image 2: State" in seen["stdin"]
 
