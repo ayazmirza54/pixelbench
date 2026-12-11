@@ -15,6 +15,7 @@ import Methodology from "./pages/Methodology";
 import SettingsPage from "./pages/Settings";
 import { Empty, LinkButton } from "./components/ui";
 import StaticNotice from "./pages/StaticNotice";
+import StaticSettings from "./pages/StaticSettings";
 import { STATIC } from "./lib/api";
 
 createRoot(document.getElementById("root")!).render(
@@ -31,7 +32,7 @@ createRoot(document.getElementById("root")!).render(
           <Route path="runs/:id" element={<RunDetail />} />
           <Route path="model" element={<ModelProfile />} />
           <Route path="methodology" element={<Methodology />} />
-          <Route path="settings" element={STATIC ? <StaticNotice /> : <SettingsPage />} />
+          <Route path="settings" element={STATIC ? <StaticSettings /> : <SettingsPage />} />
           <Route path="*" element={<Empty title="Page not found"><LinkButton to="/">Back home</LinkButton></Empty>} />
         </Route>
       </Routes>
