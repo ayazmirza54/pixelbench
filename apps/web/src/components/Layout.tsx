@@ -33,7 +33,7 @@ export default function Layout() {
     <div className="min-h-screen">
       {STATIC && (
         <div className="border-b border-line bg-accent-hl px-5 py-2 text-center text-[12px] text-body">
-          Read-only snapshot. The results shown come from mock adapters used to validate the harness, not real models.{" "}
+          Read-only snapshot. Real models are marked Unverified; Mock results only validate the harness.{" "}
           <a href={REPO_URL} className="text-accent underline underline-offset-2">Run PixelBench yourself →</a>
         </div>
       )}

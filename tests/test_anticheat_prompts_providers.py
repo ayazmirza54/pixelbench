@@ -104,6 +104,8 @@ def test_paid_runs_require_authorization_and_limit(public_dir):
 
 def test_free_detection_and_estimate(public_dir):
     assert is_free(RunRequest(model=ModelConfig(provider="mock", model="oracle")))
+    assert is_free(RunRequest(model=ModelConfig(provider="openrouter", model="google/gemma-4-31b-it:free")))
+    assert not is_free(RunRequest(model=ModelConfig(provider="openrouter", model="google/gemma-4-31b-it")))
     assert is_free(RunRequest(model=ModelConfig(provider="openai-compatible", model="m", base_url="http://localhost:8000/v1")))
     assert not is_free(RunRequest(model=ModelConfig(provider="openai-compatible", model="m", base_url="https://api.example.com/v1")))
     est = estimate_cost(RunRequest(model=ModelConfig(provider="anthropic", model="claude-opus-5-5"), challenge_ids=["PB-001", "PB-002"]))

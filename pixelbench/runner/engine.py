@@ -54,6 +54,8 @@ def is_free(req: RunRequest) -> bool:
     m = req.model
     if m.provider in FREE_PROVIDERS:
         return True
+    if m.provider == "openrouter" and m.model.endswith(":free"):  # OpenRouter's zero-price model variants
+        return True
     return m.provider == "openai-compatible" and any(h in (m.base_url or "") for h in ("localhost", "127.0.0.1", "[::1]"))
 
 
