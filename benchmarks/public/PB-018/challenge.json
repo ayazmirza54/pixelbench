@@ -1,0 +1,111 @@
+{
+  "id": "PB-018",
+  "title": "Character select",
+  "category": "gaming",
+  "difficulty": 4,
+  "seed": 5003,
+  "split": "public",
+  "template": "game_character_select",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "title",
+      "label": null
+    },
+    {
+      "kind": "hero-portrait",
+      "label": null
+    },
+    {
+      "kind": "stat-pips",
+      "label": null
+    },
+    {
+      "kind": "ability-list",
+      "label": null
+    },
+    {
+      "kind": "roster-strip",
+      "label": null
+    },
+    {
+      "kind": "cta",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Ranked · Round 3",
+    "Choose your champion",
+    "0:39",
+    "Brann",
+    "SUPPORT",
+    "A wanderer from the northern reaches who bends light to her will.",
+    "Durability",
+    "Offense",
+    "Mobility",
+    "Difficulty",
+    "Q",
+    "Ignite",
+    "5s cooldown",
+    "W",
+    "Bulwark",
+    "12s cooldown",
+    "E",
+    "Shatter",
+    "5s cooldown",
+    "R",
+    "Surge",
+    "9s cooldown",
+    "LOCK IN",
+    "Nyx",
+    "Oriel",
+    "Brann",
+    "Kael",
+    "Vesper",
+    "Rook",
+    "Isolde",
+    "Thane"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "aa0b02b49275bb4df484edaf16c364fdf7b5bbfc80deb14ed47a2e7503d0c602",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "dark"
+  ],
+  "source": "generated"
+}

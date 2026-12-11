@@ -1,0 +1,33 @@
+services:
+  pixelbench:
+    build:
+      context: .
+      dockerfile: infrastructure/Dockerfile
+    image: pixelbench:0.1.0
+    ports:
+      - "127.0.0.1:8000:8000"   # localhost only; set PIXELBENCH_ADMIN_TOKEN before exposing further
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PIXELBENCH_DATA_DIR: /data
+      # Chromium's own sandbox needs user namespaces, usually unavailable in an
+      # unprivileged container; isolation comes from the container settings below.
+      PIXELBENCH_CHROMIUM_SANDBOX: "0"
+    volumes:
+      - pixelbench-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=1g
+      - /home/pixelbench:size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    shm_size: 1gb
+    mem_limit: 4g
+    cpus: 2
+    pids_limit: 512
+    restart: unless-stopped
+
+volumes:
+  pixelbench-data:

@@ -1,0 +1,10 @@
+.venv
+data
+**/node_modules
+apps/web/dist
+benchmarks/private
+*.egg-info
+.git
+.claude
+**/__pycache__
+.env

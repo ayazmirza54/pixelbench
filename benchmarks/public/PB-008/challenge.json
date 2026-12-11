@@ -1,0 +1,215 @@
+{
+  "id": "PB-008",
+  "title": "Lumiform portfolio",
+  "category": "dashboard",
+  "difficulty": 5,
+  "seed": 2004,
+  "split": "public",
+  "template": "dash_finance",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": "The Overview / Holdings / Activity tabs switch the main panel between a performance chart, a holdings table (columns Asset, Qty, Price, Value, 24h, Trend) and a recent-activity list. Only one panel is visible at a time and the active tab is highlighted.",
+  "states": [
+    {
+      "name": "holdings",
+      "description": "After clicking the 'Holdings' tab.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Holdings",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-holdings.png"
+    },
+    {
+      "name": "activity",
+      "description": "After clicking the 'Activity' tab.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Activity",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-activity.png"
+    }
+  ],
+  "components": [
+    {
+      "kind": "sidebar",
+      "label": null
+    },
+    {
+      "kind": "tabs",
+      "label": null
+    },
+    {
+      "kind": "line-chart",
+      "label": null
+    },
+    {
+      "kind": "data-table",
+      "label": null
+    },
+    {
+      "kind": "donut-chart",
+      "label": null
+    },
+    {
+      "kind": "watchlist",
+      "label": null
+    },
+    {
+      "kind": "activity-feed",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Lumiform",
+    "Home",
+    "Portfolio",
+    "Markets",
+    "History",
+    "Security",
+    "Total portfolio value",
+    "$733,546",
+    "+$24,941 (3.40%)",
+    "past 30 days",
+    "Overview",
+    "Holdings",
+    "Activity",
+    "Allocation",
+    "Equities",
+    "35%",
+    "Bonds",
+    "26%",
+    "Crypto",
+    "12%",
+    "Cash",
+    "26%",
+    "Watchlist",
+    "FENR",
+    "+3.54%",
+    "MIRA",
+    "+0.97%",
+    "PYXL",
+    "+4.54%",
+    "SOLA",
+    "+4.56%",
+    "Trade"
+  ],
+  "functional_tests": [
+    {
+      "name": "holdings tab shows holdings table",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Holdings",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "ORIX",
+          "count": null
+        },
+        {
+          "type": "text_visible",
+          "text": "Qty",
+          "count": null
+        }
+      ]
+    },
+    {
+      "name": "activity tab shows activity feed",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Activity",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_hidden",
+          "text": "Qty",
+          "count": null
+        }
+      ]
+    },
+    {
+      "name": "overview hides holdings table",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Holdings",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "action": "click",
+          "text": "Overview",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_hidden",
+          "text": "Qty",
+          "count": null
+        }
+      ]
+    }
+  ],
+  "eval_config": {
+    "html_sha256": "a1a70963f582a33580a62f64f6a6051159f3ac3f4139fb09478a00c48a5a343f",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "interactive"
+  ],
+  "source": "generated"
+}

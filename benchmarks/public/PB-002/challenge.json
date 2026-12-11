@@ -1,0 +1,172 @@
+{
+  "id": "PB-002",
+  "title": "Fenvex pricing",
+  "category": "landing",
+  "difficulty": 2,
+  "seed": 1002,
+  "split": "public",
+  "template": "landing_pricing",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": "The Monthly/Annual toggle switches every plan price between the monthly and yearly amounts (yearly = 10x monthly) and highlights the active option.",
+  "states": [
+    {
+      "name": "annual",
+      "description": "After clicking the 'Annual' billing toggle.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Annual",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-annual.png"
+    }
+  ],
+  "components": [
+    {
+      "kind": "navbar",
+      "label": null
+    },
+    {
+      "kind": "segmented-toggle",
+      "label": null
+    },
+    {
+      "kind": "pricing-card",
+      "label": null
+    },
+    {
+      "kind": "feature-list",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Fenvex",
+    "Questions? Talk to sales",
+    "Simple, honest pricing",
+    "Start free for 14 days. No credit card required.",
+    "Monthly",
+    "Annual · save 17%",
+    "Starter",
+    "For regulated industries",
+    "$9",
+    "/month",
+    "Choose Starter",
+    "Unlimited projects",
+    "Advanced analytics",
+    "99.99% uptime SLA",
+    "Most popular",
+    "Team",
+    "For growing teams",
+    "$29",
+    "/month",
+    "Choose Team",
+    "Unlimited projects",
+    "Advanced analytics",
+    "99.99% uptime SLA",
+    "SSO & SAML",
+    "Scale",
+    "For growing teams",
+    "$99",
+    "/month",
+    "Choose Scale",
+    "Unlimited projects",
+    "Advanced analytics",
+    "99.99% uptime SLA",
+    "SSO & SAML",
+    "Daily backups"
+  ],
+  "functional_tests": [
+    {
+      "name": "annual toggle shows yearly prices",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Annual",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "$90",
+          "count": null
+        },
+        {
+          "type": "text_hidden",
+          "text": "$9",
+          "count": null
+        }
+      ]
+    },
+    {
+      "name": "monthly toggle restores monthly prices",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Annual",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "action": "click",
+          "text": "Monthly",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "$9",
+          "count": null
+        }
+      ]
+    }
+  ],
+  "eval_config": {
+    "html_sha256": "5a0fa5e59a5d8fd2ac7a85de83c42d329c1b03da4559a3b47f17cc9e5546488c",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "interactive"
+  ],
+  "source": "generated"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "PB-006",
+  "title": "Hexaline analytics",
+  "category": "dashboard",
+  "difficulty": 3,
+  "seed": 2002,
+  "split": "public",
+  "template": "dash_analytics",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "sidebar",
+      "label": null
+    },
+    {
+      "kind": "segmented-control",
+      "label": null
+    },
+    {
+      "kind": "line-chart",
+      "label": null
+    },
+    {
+      "kind": "donut-chart",
+      "label": null
+    },
+    {
+      "kind": "bar-chart",
+      "label": null
+    },
+    {
+      "kind": "ranked-bars",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Hexaline",
+    "Dashboard",
+    "Analytics",
+    "Audience",
+    "Campaigns",
+    "Exports",
+    "Settings",
+    "Analytics",
+    "24h",
+    "7d",
+    "12m",
+    "Custom",
+    "Sessions",
+    "914,400",
+    "This year",
+    "Last year",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Traffic sources",
+    "150k",
+    "visitors",
+    "Organic search",
+    "32%",
+    "Direct",
+    "17%",
+    "Referral",
+    "21%",
+    "Social",
+    "30%",
+    "Signups by weekday",
+    "last 30 days",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Top pages",
+    "/changelog",
+    "3,061",
+    "/customers",
+    "12,101",
+    "/blog/launch",
+    "23,809",
+    "/pricing",
+    "21,022",
+    "/blog/launch",
+    "18,537",
+    "/docs/api",
+    "2,838"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "90230df0c2c354a7da14eb7f976275e49302010d9e84b7b3567e285c35a44e2f",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [],
+  "source": "generated"
+}

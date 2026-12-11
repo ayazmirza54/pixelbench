@@ -1,0 +1,83 @@
+{
+  "id": "PB-020",
+  "title": "LUMIGATE brutalist",
+  "category": "experimental",
+  "difficulty": 1,
+  "seed": 6001,
+  "split": "public",
+  "template": "exp_brutalist",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "top-bar",
+      "label": null
+    },
+    {
+      "kind": "display-type",
+      "label": null
+    },
+    {
+      "kind": "bordered-grid",
+      "label": null
+    },
+    {
+      "kind": "button",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "LUMIGATE®",
+    "INDEX / WORK / ABOUT / CONTACT",
+    "EST. 2018",
+    "Build pages.",
+    "loud",
+    "WE ARE A 6-PERSON STUDIO MAKING UNAPOLOGETIC WEBSITES, IDENTITIES AND TYPE FOR PEOPLE WHO ARE TIRED OF SAFE.",
+    "122",
+    "PROJECTS SHIPPED",
+    "6",
+    "AWARDS IGNORED",
+    "START A PROJECT →"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "cac094d23d1a49a80e718b0dc51bfa9e4391932284e694f53e48470d9552fa4d",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "brutalist"
+  ],
+  "source": "generated"
+}

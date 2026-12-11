@@ -1,0 +1,92 @@
+{
+  "id": "PB-013",
+  "title": "Terminal session",
+  "category": "desktop",
+  "difficulty": 2,
+  "seed": 4001,
+  "split": "public",
+  "template": "desktop_terminal",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "laptop",
+      "width": 1280,
+      "height": 800,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "window-chrome",
+      "label": null
+    },
+    {
+      "kind": "tab-strip",
+      "label": null
+    },
+    {
+      "kind": "terminal-output",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "kai@forge — ~/pyxloop",
+    "zsh — pyxloop",
+    "node",
+    "ssh forge",
+    "kai@forge",
+    ": $ git status On branch Changes not staged for commit: : $ npm test parses config handles empty input formats currency parses config Tests: , 2 failed : $",
+    "~/pyxloop",
+    "feature/auth",
+    "modified: src/server.ts",
+    "modified: package.json",
+    "kai@forge",
+    "~/pyxloop",
+    "✗",
+    "(57 ms)",
+    "✓",
+    "(17 ms)",
+    "✗",
+    "(31 ms)",
+    "✓",
+    "(49 ms)",
+    "42 passed",
+    "kai@forge",
+    "~/pyxloop"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "d33e3d8901b7c9977fb7b189aa6b8817a07949fbefac553d1bff23f6cf6ec7d0",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "dark",
+    "monospace"
+  ],
+  "source": "generated"
+}

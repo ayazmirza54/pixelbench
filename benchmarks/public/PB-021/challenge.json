@@ -1,0 +1,100 @@
+{
+  "id": "PB-021",
+  "title": "Fennest bento",
+  "category": "experimental",
+  "difficulty": 3,
+  "seed": 6002,
+  "split": "public",
+  "template": "exp_bento",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "headline",
+      "label": null
+    },
+    {
+      "kind": "bento-grid",
+      "label": null
+    },
+    {
+      "kind": "chart-tile",
+      "label": null
+    },
+    {
+      "kind": "stat-tile",
+      "label": null
+    },
+    {
+      "kind": "quote-tile",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Everything your team needs, in one fast workspace.",
+    "Fennest brings planning, docs and delivery together so nothing slips through the cracks.",
+    "Realtime roadmap",
+    "See every initiative move as your team works.",
+    "Uptime",
+    "99.9%",
+    "last 12 months",
+    "Integrations",
+    "Zapier",
+    "Discord",
+    "Notion",
+    "Jira",
+    "Slack",
+    "Stripe",
+    "“Fennest replaced four tools for us. Our planning meetings are half as long.”",
+    "FK",
+    "Felix Khan · Design Lead",
+    "Shipped this week",
+    "77",
+    "issues closed across 3 teams",
+    "Private by default",
+    "SOC 2 Type II, SSO and granular permissions.",
+    "Focus time",
+    "Hours of uninterrupted work per person, per week."
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "f9f3e780a08ec8429e9502d7d359ffb29e1b61de4393ba28bad4220fb9e1a998",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "bento"
+  ],
+  "source": "generated"
+}

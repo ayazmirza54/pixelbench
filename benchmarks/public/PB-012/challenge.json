@@ -1,0 +1,92 @@
+{
+  "id": "PB-012",
+  "title": "Chat with Lucas Costa",
+  "category": "mobile",
+  "difficulty": 4,
+  "seed": 3004,
+  "split": "public",
+  "template": "mobile_messaging",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "status-bar",
+      "label": null
+    },
+    {
+      "kind": "chat-header",
+      "label": null
+    },
+    {
+      "kind": "message-bubbles",
+      "label": null
+    },
+    {
+      "kind": "typing-indicator",
+      "label": null
+    },
+    {
+      "kind": "composer",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "10:24",
+    "LC",
+    "Lucas Costa",
+    "online",
+    "Hey! Are we still on for the weekend?",
+    "10:18",
+    "Yes! I booked the table for 7:30 🙌",
+    "9:51",
+    "Today",
+    "Perfect. Should I bring the map?",
+    "9:17",
+    "Please do — and the charger, mine died again",
+    "11:32",
+    "Ha, classic. See you there!",
+    "11:34",
+    "Running 13 min late, sorry!",
+    "11:16",
+    "Message"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "34a7cf053fb99f826e946a6c63ce6abf911964af272fa28485769d2dca916780",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [],
+  "source": "generated"
+}

@@ -1,0 +1,184 @@
+{
+  "suite": "core",
+  "benchmark_version": "core-v1",
+  "generator_version": "gen-1.0",
+  "split": "public",
+  "challenges": [
+    {
+      "id": "PB-001",
+      "template": "landing_hero",
+      "seed": 1001,
+      "category": "landing",
+      "difficulty": 1,
+      "sha256": "d85e930791f747c6e7a760cea34ac7a4b485ead6d8a6363a973312af2a4b1f8a"
+    },
+    {
+      "id": "PB-002",
+      "template": "landing_pricing",
+      "seed": 1002,
+      "category": "landing",
+      "difficulty": 2,
+      "sha256": "5a0fa5e59a5d8fd2ac7a85de83c42d329c1b03da4559a3b47f17cc9e5546488c"
+    },
+    {
+      "id": "PB-003",
+      "template": "landing_editorial",
+      "seed": 1003,
+      "category": "landing",
+      "difficulty": 3,
+      "sha256": "28c782411083f19ab10b1f0a77fd588d6b4599ea42a81734fbcc1e8060f45304"
+    },
+    {
+      "id": "PB-004",
+      "template": "landing_storefront",
+      "seed": 1004,
+      "category": "landing",
+      "difficulty": 4,
+      "sha256": "96be77b0ee864a7b741273017cf7bf7410465e0ffebe69d4baf34968aee3e321"
+    },
+    {
+      "id": "PB-005",
+      "template": "dash_kpi",
+      "seed": 2001,
+      "category": "dashboard",
+      "difficulty": 2,
+      "sha256": "9b74cf8c989da72b5f8d144b20792ad5fbe66b82c15834ca5f8cdcd715feaa1c"
+    },
+    {
+      "id": "PB-006",
+      "template": "dash_analytics",
+      "seed": 2002,
+      "category": "dashboard",
+      "difficulty": 3,
+      "sha256": "90230df0c2c354a7da14eb7f976275e49302010d9e84b7b3567e285c35a44e2f"
+    },
+    {
+      "id": "PB-007",
+      "template": "dash_infra",
+      "seed": 2003,
+      "category": "dashboard",
+      "difficulty": 4,
+      "sha256": "dfe0f2bcc8bb826abcc743a4268840f4acb44b38fa1d10590514985909a0209b"
+    },
+    {
+      "id": "PB-008",
+      "template": "dash_finance",
+      "seed": 2004,
+      "category": "dashboard",
+      "difficulty": 5,
+      "sha256": "a1a70963f582a33580a62f64f6a6051159f3ac3f4139fb09478a00c48a5a343f"
+    },
+    {
+      "id": "PB-009",
+      "template": "mobile_music",
+      "seed": 3001,
+      "category": "mobile",
+      "difficulty": 1,
+      "sha256": "b206aac5c8c645d2467dfe0a09992badd91dee39812daa99d5a744fb5a0daf2c"
+    },
+    {
+      "id": "PB-010",
+      "template": "mobile_banking",
+      "seed": 3002,
+      "category": "mobile",
+      "difficulty": 2,
+      "sha256": "2f1a6fd1524f958d3d9af751a895c6f78e38f34f01c6a96297d191e4d0ef07f7"
+    },
+    {
+      "id": "PB-011",
+      "template": "mobile_fitness",
+      "seed": 3003,
+      "category": "mobile",
+      "difficulty": 3,
+      "sha256": "6d36d75681736baddf0bc5bd618a07efae5aacf9223e1aebac1d4cf17d1fbf85"
+    },
+    {
+      "id": "PB-012",
+      "template": "mobile_messaging",
+      "seed": 3004,
+      "category": "mobile",
+      "difficulty": 4,
+      "sha256": "34a7cf053fb99f826e946a6c63ce6abf911964af272fa28485769d2dca916780"
+    },
+    {
+      "id": "PB-013",
+      "template": "desktop_terminal",
+      "seed": 4001,
+      "category": "desktop",
+      "difficulty": 2,
+      "sha256": "d33e3d8901b7c9977fb7b189aa6b8817a07949fbefac553d1bff23f6cf6ec7d0"
+    },
+    {
+      "id": "PB-014",
+      "template": "desktop_files",
+      "seed": 4002,
+      "category": "desktop",
+      "difficulty": 3,
+      "sha256": "e74452fcf9be38fa959dd1f1e9ad6f0a409d5797296cf0796855f781d79724ee"
+    },
+    {
+      "id": "PB-015",
+      "template": "desktop_ide",
+      "seed": 4003,
+      "category": "desktop",
+      "difficulty": 4,
+      "sha256": "9f1f9d7e1d4e5c839fe2c043d50ccfcce56f63499c22a918eda59e934cf975f7"
+    },
+    {
+      "id": "PB-016",
+      "template": "game_settings",
+      "seed": 5001,
+      "category": "gaming",
+      "difficulty": 2,
+      "sha256": "eac33cc35ac9cf67726f4193c56828138ed787695c0f8548e3cf56b408e0c595"
+    },
+    {
+      "id": "PB-017",
+      "template": "game_inventory",
+      "seed": 5002,
+      "category": "gaming",
+      "difficulty": 3,
+      "sha256": "92107b32989b90277aab132dfb1eeb90338ccfe6755326f36100163ada323ef5"
+    },
+    {
+      "id": "PB-018",
+      "template": "game_character_select",
+      "seed": 5003,
+      "category": "gaming",
+      "difficulty": 4,
+      "sha256": "aa0b02b49275bb4df484edaf16c364fdf7b5bbfc80deb14ed47a2e7503d0c602"
+    },
+    {
+      "id": "PB-019",
+      "template": "game_skilltree",
+      "seed": 5004,
+      "category": "gaming",
+      "difficulty": 5,
+      "sha256": "fb06d7b1d412297e8ef2d67ae248da2676fc686ba4401abb54bdc8b694461c76"
+    },
+    {
+      "id": "PB-020",
+      "template": "exp_brutalist",
+      "seed": 6001,
+      "category": "experimental",
+      "difficulty": 1,
+      "sha256": "cac094d23d1a49a80e718b0dc51bfa9e4391932284e694f53e48470d9552fa4d"
+    },
+    {
+      "id": "PB-021",
+      "template": "exp_bento",
+      "seed": 6002,
+      "category": "experimental",
+      "difficulty": 3,
+      "sha256": "f9f3e780a08ec8429e9502d7d359ffb29e1b61de4393ba28bad4220fb9e1a998"
+    },
+    {
+      "id": "PB-022",
+      "template": "exp_glass",
+      "seed": 6003,
+      "category": "experimental",
+      "difficulty": 4,
+      "sha256": "5ca069ce03d3b62c038e661f14046664918313a16425d9d142e19970f3579231"
+    }
+  ]
+}

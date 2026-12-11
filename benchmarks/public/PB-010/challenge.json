@@ -1,0 +1,107 @@
+{
+  "id": "PB-010",
+  "title": "Brixstack banking",
+  "category": "mobile",
+  "difficulty": 2,
+  "seed": 3002,
+  "split": "public",
+  "template": "mobile_banking",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "status-bar",
+      "label": null
+    },
+    {
+      "kind": "balance-card",
+      "label": null
+    },
+    {
+      "kind": "action-grid",
+      "label": null
+    },
+    {
+      "kind": "transaction-list",
+      "label": null
+    },
+    {
+      "kind": "tab-bar",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "9:41",
+    "Welcome back",
+    "Dario",
+    "DB",
+    "Total balance",
+    "$22,161",
+    "•••• 4746",
+    "Brixstack",
+    "Send",
+    "Top up",
+    "Cards",
+    "More",
+    "Recent activity",
+    "See all",
+    "Metro Transit",
+    "Today, 16:30",
+    "-$361.40",
+    "Metro Transit",
+    "Today, 16:54",
+    "-$286.03",
+    "Refund",
+    "Mon, 17:20",
+    "+$3,168",
+    "Salary",
+    "Today, 10:10",
+    "-$617.16",
+    "Refund",
+    "Today, 21:36",
+    "-$320.71",
+    "Home",
+    "Insights",
+    "Cards",
+    "Profile"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "2f1a6fd1524f958d3d9af751a895c6f78e38f34f01c6a96297d191e4d0ef07f7",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [],
+  "source": "generated"
+}

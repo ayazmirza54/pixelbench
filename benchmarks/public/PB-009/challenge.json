@@ -1,0 +1,114 @@
+{
+  "id": "PB-009",
+  "title": "Player — Quiet Signals",
+  "category": "mobile",
+  "difficulty": 1,
+  "seed": 3001,
+  "split": "public",
+  "template": "mobile_music",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": "Pressing the round Play button (accessible name 'Play') switches it to a pause icon, changes the status text under the controls from 'Paused' to 'Playing', and the button's accessible name becomes 'Pause'.",
+  "states": [
+    {
+      "name": "playing",
+      "description": "After pressing the round play button.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Play",
+          "role": "button",
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-playing.png"
+    }
+  ],
+  "components": [
+    {
+      "kind": "status-bar",
+      "label": null
+    },
+    {
+      "kind": "album-art",
+      "label": null
+    },
+    {
+      "kind": "progress",
+      "label": null
+    },
+    {
+      "kind": "media-controls",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "9:41",
+    "Now playing",
+    "Quiet Signals",
+    "Omar Lindqvist",
+    "1:06",
+    "4:19",
+    "Paused"
+  ],
+  "functional_tests": [
+    {
+      "name": "play button toggles playback state",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Play",
+          "role": "button",
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "Playing",
+          "count": null
+        }
+      ]
+    }
+  ],
+  "eval_config": {
+    "html_sha256": "b206aac5c8c645d2467dfe0a09992badd91dee39812daa99d5a744fb5a0daf2c",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "interactive"
+  ],
+  "source": "generated"
+}

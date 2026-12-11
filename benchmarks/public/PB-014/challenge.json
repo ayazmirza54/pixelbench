@@ -1,0 +1,119 @@
+{
+  "id": "PB-014",
+  "title": "File manager",
+  "category": "desktop",
+  "difficulty": 3,
+  "seed": 4002,
+  "split": "public",
+  "template": "desktop_files",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "window-chrome",
+      "label": null
+    },
+    {
+      "kind": "sidebar-tree",
+      "label": null
+    },
+    {
+      "kind": "toolbar",
+      "label": null
+    },
+    {
+      "kind": "file-grid",
+      "label": null
+    },
+    {
+      "kind": "inspector",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Documents",
+    "Favorites",
+    "Recents",
+    "Desktop",
+    "Documents",
+    "Downloads",
+    "Projects",
+    "Locations",
+    "Cloud Drive",
+    "Shared",
+    "Documents ›",
+    "Launch",
+    "Search",
+    "MD",
+    "notes.md",
+    "SQL",
+    "schema.sql",
+    "XLSX",
+    "q3-report.xlsx",
+    "MP4",
+    "demo.mp4",
+    "KEY",
+    "deck.key",
+    "SVG",
+    "logo.svg",
+    "PDF",
+    "invoice-0423.pdf",
+    "PDF",
+    "roadmap.pdf",
+    "CSV",
+    "budget.csv",
+    "PNG",
+    "hero.png",
+    "ZIP",
+    "brand-kit.zip",
+    "11 items, 117 GB available",
+    "schema.sql",
+    "Kind",
+    "SQL file",
+    "Size",
+    "80.1 MB",
+    "Modified",
+    "23 Oct, 13:10",
+    "Owner",
+    "Lucas Larsen"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "e74452fcf9be38fa959dd1f1e9ad6f0a409d5797296cf0796855f781d79724ee",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [],
+  "source": "generated"
+}

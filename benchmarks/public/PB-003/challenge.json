@@ -1,0 +1,111 @@
+{
+  "id": "PB-003",
+  "title": "The Meridian front page",
+  "category": "landing",
+  "difficulty": 3,
+  "seed": 1003,
+  "split": "public",
+  "template": "landing_editorial",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "masthead",
+      "label": null
+    },
+    {
+      "kind": "section-nav",
+      "label": null
+    },
+    {
+      "kind": "article",
+      "label": null
+    },
+    {
+      "kind": "ranked-list",
+      "label": null
+    },
+    {
+      "kind": "story-grid",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Vol. 29 · No. 7",
+    "Subscribe · Sign in",
+    "The Meridian",
+    "World",
+    "Technology",
+    "Design",
+    "Science",
+    "Culture",
+    "Opinion",
+    "Science",
+    "How Tallinn rebuilt its libraries",
+    "A decade of quiet experiments turned into one of the most studied urban stories of the year. We spent four months with the planners, residents and skeptics.",
+    "By Hana Novak · 11 min read",
+    "Most read",
+    "1",
+    "How Nairobi learned to love its libraries",
+    "Priya Mensah",
+    "2",
+    "When Kyoto rethought the libraries",
+    "Sofia Tanaka",
+    "3",
+    "Why Nairobi learned to love its transit maps",
+    "Kenji Mensah",
+    "4",
+    "When Porto rebuilt its harbor",
+    "Kenji Kowalski",
+    "Culture",
+    "How Nairobi learned to love its libraries",
+    "Reporting by Priya Mensah. A closer look at the people and decisions behind the change.",
+    "Science",
+    "When Kyoto rethought the libraries",
+    "Reporting by Sofia Tanaka. A closer look at the people and decisions behind the change.",
+    "Science",
+    "Why Nairobi learned to love its transit maps",
+    "Reporting by Kenji Mensah. A closer look at the people and decisions behind the change."
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "28c782411083f19ab10b1f0a77fd588d6b4599ea42a81734fbcc1e8060f45304",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "editorial"
+  ],
+  "source": "generated"
+}

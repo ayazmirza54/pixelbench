@@ -1,0 +1,179 @@
+@import "tailwindcss";
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/instrument-serif/400-italic.css";
+
+/* Visual identity matched to ayazmirza.dev: warm olive-black, cream ink, sage accent,
+   Instrument Serif display type and OpenMono Kinky monospace body. */
+@font-face {
+  font-family: "OpenMono Kinky";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/openmono-kinky-regular.woff2") format("woff2");
+}
+
+:root,
+[data-theme="dark"] {
+  --pb-bg: #0f100d;
+  --pb-surface: #17180f;
+  --pb-surface-2: #1b1c16;
+  --pb-surface-3: #24251d;
+  --pb-line: #26271f;
+  --pb-line-strong: #3a3b31;
+  --pb-text: #ecebe2;
+  --pb-body: #c4c3b8;
+  --pb-muted: #8e8e82;
+  --pb-faint: #6b6b62;
+  --pb-accent: #7fc4a6;
+  --pb-accent-strong: #9fd6bd;
+  --pb-accent-soft: rgba(127, 196, 166, 0.1);
+  --pb-accent-hl: #1f3a2f;
+  --pb-good: #7fc4a6;
+  --pb-warn: #e3bb6a;
+  --pb-bad: #ff8a7a;
+  --pb-info: #93b6d8;
+  --pb-grid: rgba(236, 235, 226, 0.07);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --pb-bg: #fbfbf8;
+  --pb-surface: #ffffff;
+  --pb-surface-2: #f2f1ea;
+  --pb-surface-3: #e8e7dc;
+  --pb-line: #e8e7dc;
+  --pb-line-strong: #cbcac0;
+  --pb-text: #141413;
+  --pb-body: #3a3a34;
+  --pb-muted: #6b6b62;
+  --pb-faint: #8e8e82;
+  --pb-accent: #0e5c4a;
+  --pb-accent-strong: #0a4a3b;
+  --pb-accent-soft: rgba(14, 92, 74, 0.08);
+  --pb-accent-hl: #e3ece8;
+  --pb-good: #0e5c4a;
+  --pb-warn: #8a5a00;
+  --pb-bad: #b42318;
+  --pb-info: #2d5f8f;
+  --pb-grid: rgba(20, 20, 19, 0.08);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--pb-bg);
+  --color-surface: var(--pb-surface);
+  --color-surface-2: var(--pb-surface-2);
+  --color-surface-3: var(--pb-surface-3);
+  --color-line: var(--pb-line);
+  --color-line-strong: var(--pb-line-strong);
+  --color-fg: var(--pb-text);
+  --color-muted: var(--pb-muted);
+  --color-faint: var(--pb-faint);
+  --color-accent: var(--pb-accent);
+  --color-accent-strong: var(--pb-accent-strong);
+  --color-accent-soft: var(--pb-accent-soft);
+  --color-good: var(--pb-good);
+  --color-warn: var(--pb-warn);
+  --color-bad: var(--pb-bad);
+  --color-info: var(--pb-info);
+  --color-body: var(--pb-body);
+  --color-accent-hl: var(--pb-accent-hl);
+  --font-sans: "OpenMono Kinky", ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  --font-mono: "OpenMono Kinky", ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 3px;
+  --radius-xl: 4px;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  background: var(--pb-bg);
+  color: var(--pb-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Dot-grid motif (as on ayazmirza.dev figure panels) */
+.pixel-grid {
+  background-image: radial-gradient(var(--pb-grid) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+.display em {
+  font-style: italic;
+  color: var(--pb-accent);
+}
+
+/* "— LABEL" kicker */
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pb-muted);
+}
+.kicker::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--pb-accent);
+}
+
+.checker {
+  background-color: var(--pb-surface-2);
+  background-image:
+    linear-gradient(45deg, var(--pb-surface-3) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--pb-surface-3) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--pb-surface-3) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--pb-surface-3) 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+::selection {
+  background: var(--pb-accent-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--pb-accent);
+  outline-offset: 2px;
+}
+
+/* Thin scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--pb-line-strong) transparent;
+}
+
+input[type="range"] {
+  accent-color: var(--pb-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "PB-017",
+  "title": "Inventory screen",
+  "category": "gaming",
+  "difficulty": 3,
+  "seed": 5002,
+  "split": "public",
+  "template": "game_inventory",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "character-panel",
+      "label": null
+    },
+    {
+      "kind": "stat-list",
+      "label": null
+    },
+    {
+      "kind": "item-grid",
+      "label": null
+    },
+    {
+      "kind": "rarity-slots",
+      "label": null
+    },
+    {
+      "kind": "detail-panel",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Character",
+    "Arcanist",
+    "Lv. 32",
+    "Strength",
+    "54",
+    "Agility",
+    "29",
+    "Intellect",
+    "50",
+    "Vitality",
+    "26",
+    "Luck",
+    "6",
+    "Inventory · 16/30",
+    "14,978",
+    "All",
+    "Weapons",
+    "Armor",
+    "Consumables",
+    "Materials",
+    "97",
+    "Details",
+    "EPIC · TRINKET",
+    "Moon Elixir",
+    "Forged in a forgotten foundry. Hums faintly when enemies are near.",
+    "+36 Strength",
+    "+2% Critical chance",
+    "+15 Armor",
+    "Equip",
+    "Drop"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "92107b32989b90277aab132dfb1eeb90338ccfe6755326f36100163ada323ef5",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "dark"
+  ],
+  "source": "generated"
+}

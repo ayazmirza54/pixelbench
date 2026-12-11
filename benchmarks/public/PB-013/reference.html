@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Terminal</title><style>:root{--bg:#0d1211;--surface:#18201f;--surface2:#202c2a;--border:#2d3e3b;--text:#eef1f1;--muted:#96a6a3;--brand:#49e1c9;--brand-soft:#1d4942;--on-brand:#0e1b19;--accent:#4a99d3;--success:#37be71;--danger:#e0525b;--warning:#f4aa2a;--r:10px;--rs:8px;--u:4px;--shadow:0 8px 24px rgba(0,0,0,.35);}*{box-sizing:border-box;margin:0;padding:0}html,body{min-height:100%}button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}input{font:inherit;color:inherit}svg{flex:none}body{background:#274944;font-family:Verdana, 'DejaVu Sans', sans-serif;width:1280px;height:800px;position:relative;overflow:hidden}
+.win{position:absolute;inset:70px 120px;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--surface);box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column}
+.tb{height:38px;display:flex;align-items:center;position:relative;border-bottom:1px solid var(--border);flex:none}.tl{display:flex;gap:8px;padding-left:14px}.tl i{width:12px;height:12px;border-radius:50%;display:block}
+.tt{position:absolute;left:0;right:0;text-align:center;font-size:13px;color:var(--muted);pointer-events:none}.tabs{display:flex;background:var(--surface2);border-bottom:1px solid var(--border)}
+.tab{padding:9px 18px;font-size:12px;color:var(--muted);border-right:1px solid var(--border);font-family:'Courier New', 'Liberation Mono', monospace}.tab.on{background:var(--bg);color:var(--text)}
+pre{flex:1;background:var(--bg);color:var(--text);font-family:'Courier New', 'Liberation Mono', monospace;font-size:15px;line-height:1.6;padding:16px 20px;overflow:hidden}
+.cur{display:inline-block;width:9px;height:17px;background:var(--text);vertical-align:-3px}</style></head><body><div class="win"><div class="tb" style="background:var(--surface2)"><span class="tl"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></span><span class="tt">kai@forge — ~/pyxloop</span></div><div class="tabs"><div class="tab on">zsh — pyxloop</div><div class="tab">node</div><div class="tab">ssh forge</div></div><pre><span style="color:var(--success)">kai@forge</span>:<span style="color:var(--brand)">~/pyxloop</span>$ git status
+On branch <span style='color:var(--accent)'>feature/auth</span>
+Changes not staged for commit:
+  <span style='color:var(--danger)'>modified:   src/server.ts</span>
+  <span style='color:var(--danger)'>modified:   package.json</span>
+
+<span style="color:var(--success)">kai@forge</span>:<span style="color:var(--brand)">~/pyxloop</span>$ npm test
+ <span style='color:var(--danger)'>✗</span> parses config <span style='color:var(--muted)'>(57 ms)</span>
+ <span style='color:var(--success)'>✓</span> handles empty input <span style='color:var(--muted)'>(17 ms)</span>
+ <span style='color:var(--danger)'>✗</span> formats currency <span style='color:var(--muted)'>(31 ms)</span>
+ <span style='color:var(--success)'>✓</span> parses config <span style='color:var(--muted)'>(49 ms)</span>
+
+ Tests: <span style='color:var(--success)'>42 passed</span>, 2 failed
+<span style="color:var(--success)">kai@forge</span>:<span style="color:var(--brand)">~/pyxloop</span>$ <span class="cur"></span></pre></div></body></html>

@@ -1,0 +1,124 @@
+{
+  "id": "PB-022",
+  "title": "Weather — Accra",
+  "category": "experimental",
+  "difficulty": 4,
+  "seed": 6003,
+  "split": "public",
+  "template": "exp_glass",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "blurred-background",
+      "label": null
+    },
+    {
+      "kind": "glass-card",
+      "label": null
+    },
+    {
+      "kind": "hourly-strip",
+      "label": null
+    },
+    {
+      "kind": "range-bars",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Accra",
+    "28°",
+    "Clear skies",
+    "H:32° L:22°",
+    "Wind",
+    "38 km/h",
+    "Humidity",
+    "35%",
+    "UV",
+    "10",
+    "AQI",
+    "109",
+    "Hourly forecast",
+    "9:00",
+    "7°",
+    "10:00",
+    "18°",
+    "11:00",
+    "9°",
+    "12:00",
+    "13°",
+    "13:00",
+    "23°",
+    "14:00",
+    "8°",
+    "15:00",
+    "24°",
+    "16:00",
+    "7°",
+    "7-day forecast",
+    "Today",
+    "23°",
+    "28°",
+    "Tue",
+    "3°",
+    "8°",
+    "Wed",
+    "14°",
+    "23°",
+    "Thu",
+    "2°",
+    "8°",
+    "Fri",
+    "10°",
+    "15°",
+    "Sat",
+    "4°",
+    "10°",
+    "Sun",
+    "6°",
+    "14°"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "5ca069ce03d3b62c038e661f14046664918313a16425d9d142e19970f3579231",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "glassmorphism",
+    "layered-effects"
+  ],
+  "source": "generated"
+}

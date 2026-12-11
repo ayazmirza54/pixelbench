@@ -1,0 +1,174 @@
+{
+  "id": "PB-016",
+  "title": "Game settings",
+  "category": "gaming",
+  "difficulty": 2,
+  "seed": 5001,
+  "split": "public",
+  "template": "game_settings",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": "The Video / Audio / Controls tabs switch the visible settings list. Audio contains 'Master volume', 'Music', 'Effects', 'Voice chat', 'Subtitles'. Controls contains 'Invert Y axis', 'Mouse sensitivity' and key bindings. Only the active tab's settings are visible.",
+  "states": [
+    {
+      "name": "audio",
+      "description": "After clicking the 'Audio' tab.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Audio",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-audio.png"
+    },
+    {
+      "name": "controls",
+      "description": "After clicking the 'Controls' tab.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Controls",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-controls.png"
+    }
+  ],
+  "components": [
+    {
+      "kind": "tabs",
+      "label": null
+    },
+    {
+      "kind": "option-cycler",
+      "label": null
+    },
+    {
+      "kind": "slider",
+      "label": null
+    },
+    {
+      "kind": "toggle",
+      "label": null
+    },
+    {
+      "kind": "keybind",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Settings",
+    "//",
+    "Video",
+    "Audio",
+    "Controls",
+    "Resolution",
+    "‹ ›",
+    "2560 × 1440",
+    "Display mode",
+    "‹ ›",
+    "Fullscreen",
+    "Texture quality",
+    "‹ ›",
+    "Medium",
+    "V-Sync",
+    "Field of view",
+    "71",
+    "Motion blur",
+    "ESC",
+    "Back",
+    "R",
+    "Reset defaults",
+    "ENTER",
+    "Apply"
+  ],
+  "functional_tests": [
+    {
+      "name": "audio tab shows audio settings",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Audio",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "Master volume",
+          "count": null
+        },
+        {
+          "type": "text_hidden",
+          "text": "Resolution",
+          "count": null
+        }
+      ]
+    },
+    {
+      "name": "controls tab shows key bindings",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Controls",
+          "role": null,
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "Mouse sensitivity",
+          "count": null
+        }
+      ]
+    }
+  ],
+  "eval_config": {
+    "html_sha256": "eac33cc35ac9cf67726f4193c56828138ed787695c0f8548e3cf56b408e0c595",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "interactive",
+    "dark"
+  ],
+  "source": "generated"
+}

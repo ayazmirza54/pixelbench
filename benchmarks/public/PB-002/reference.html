@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fenvex</title><style>:root{--bg:#f5f7f7;--surface:#ffffff;--surface2:#eef1f2;--border:#dce3e4;--text:#182325;--muted:#607276;--brand:#24aecf;--brand-soft:#e3f3f7;--on-brand:#ffffff;--accent:#3356cc;--success:#2e9e5f;--danger:#d92632;--warning:#e9980c;--r:10px;--rs:8px;--u:4px;--shadow:0 10px 30px rgba(0,0,0,.10);}*{box-sizing:border-box;margin:0;padding:0}html,body{min-height:100%}button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}input{font:inherit;color:inherit}svg{flex:none}
+body{background:var(--bg);color:var(--text);font-family:Tahoma, 'DejaVu Sans', sans-serif;font-size:16px;padding:40px 80px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:20px}
+.intro{text-align:center;margin:56px 0 32px}
+h1{font-family:Georgia, 'DejaVu Serif', serif;font-size:48px;font-weight:700;letter-spacing:-1px}
+.intro p{color:var(--muted);margin-top:12px;font-size:18px}
+.toggle{display:inline-flex;margin-top:28px;background:var(--surface2);border-radius:999px;padding:4px}
+.toggle button{padding:10px 22px;border-radius:999px;font-weight:600;color:var(--muted)}
+.toggle button.on{background:var(--surface);color:var(--text);box-shadow:var(--shadow)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1080px;margin:0 auto}
+.card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:32px;box-shadow:var(--shadow)}
+.card.pop{border:2px solid var(--brand)}
+.badge{position:absolute;top:-13px;left:32px;background:var(--brand);color:var(--on-brand);font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+h3{font-size:20px}.desc{color:var(--muted);margin-top:6px;font-size:14px}
+.price{margin:24px 0}.price span{font-size:44px;font-weight:800}.price small{color:var(--muted);margin-left:4px}
+.y,.per-y{display:none}body.annual .y,body.annual .per-y{display:inline}body.annual .m,body.annual .per-m{display:none}
+.card button{width:100%;padding:13px;border-radius:var(--rs);font-weight:700}
+.primary{background:var(--brand);color:var(--on-brand)}.ghost{border:1px solid var(--border)!important;background:var(--surface2)}
+ul{list-style:none;margin-top:24px;display:grid;gap:12px;font-size:14px}li{display:flex;gap:10px;align-items:center}
+</style></head><body><header><div class="logo">Fenvex</div><span style="color:var(--muted)">Questions? Talk to sales</span></header>
+<div class="intro"><h1>Simple, honest pricing</h1><p>Start free for 14 days. No credit card required.</p>
+<div class="toggle"><button class="on" id="mo">Monthly</button><button id="an">Annual · save 17%</button></div></div>
+<div class="grid"><div class="card">
+<h3>Starter</h3><p class="desc">For regulated industries</p>
+<div class="price"><span class="m">$9</span><span class="y">$90</span><small class="per-m">/month</small><small class="per-y">/year</small></div>
+<button class="ghost">Choose Starter</button><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Unlimited projects</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Advanced analytics</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>99.99% uptime SLA</span></li></ul></div><div class="card pop"><div class="badge">Most popular</div>
+<h3>Team</h3><p class="desc">For growing teams</p>
+<div class="price"><span class="m">$29</span><span class="y">$290</span><small class="per-m">/month</small><small class="per-y">/year</small></div>
+<button class="primary">Choose Team</button><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Unlimited projects</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Advanced analytics</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>99.99% uptime SLA</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>SSO & SAML</span></li></ul></div><div class="card">
+<h3>Scale</h3><p class="desc">For growing teams</p>
+<div class="price"><span class="m">$99</span><span class="y">$990</span><small class="per-m">/month</small><small class="per-y">/year</small></div>
+<button class="ghost">Choose Scale</button><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Unlimited projects</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Advanced analytics</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>99.99% uptime SLA</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>SSO & SAML</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Daily backups</span></li></ul></div></div><script>const mo=document.getElementById('mo'),an=document.getElementById('an');
+an.onclick=()=>{document.body.classList.add('annual');an.classList.add('on');mo.classList.remove('on')};
+mo.onclick=()=>{document.body.classList.remove('annual');mo.classList.add('on');an.classList.remove('on')};</script></body></html>

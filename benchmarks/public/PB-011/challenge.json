@@ -1,0 +1,114 @@
+{
+  "id": "PB-011",
+  "title": "Fitness summary",
+  "category": "mobile",
+  "difficulty": 3,
+  "seed": 3003,
+  "split": "public",
+  "template": "mobile_fitness",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "status-bar",
+      "label": null
+    },
+    {
+      "kind": "activity-rings",
+      "label": null
+    },
+    {
+      "kind": "stat-grid",
+      "label": null
+    },
+    {
+      "kind": "bar-chart",
+      "label": null
+    },
+    {
+      "kind": "list",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "7:12",
+    "Tuesday, 10 March",
+    "Summary",
+    "Move",
+    "533/600 kcal",
+    "Exercise",
+    "55/60 min",
+    "Stand",
+    "11/12 h",
+    "Steps",
+    "12,346",
+    "Distance",
+    "6.9 km",
+    "Heart",
+    "70 bpm",
+    "Steps this week",
+    "avg 6,177",
+    "M",
+    "T",
+    "W",
+    "T",
+    "F",
+    "S",
+    "S",
+    "Workouts",
+    "Strength",
+    "52 min · 253 kcal",
+    "Yesterday",
+    "Outdoor run",
+    "45 min · 311 kcal",
+    "Mon",
+    "Cycling",
+    "65 min · 332 kcal",
+    "Mon",
+    "Swim",
+    "70 min · 456 kcal",
+    "Yesterday",
+    "Yoga",
+    "36 min · 544 kcal",
+    "Today"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "6d36d75681736baddf0bc5bd618a07efae5aacf9223e1aebac1d4cf17d1fbf85",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [],
+  "source": "generated"
+}

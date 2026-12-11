@@ -1,0 +1,86 @@
+{
+  "id": "PB-001",
+  "title": "Lumiwave hero",
+  "category": "landing",
+  "difficulty": 1,
+  "seed": 1001,
+  "split": "public",
+  "template": "landing_hero",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "navbar",
+      "label": null
+    },
+    {
+      "kind": "hero",
+      "label": null
+    },
+    {
+      "kind": "button",
+      "label": null
+    },
+    {
+      "kind": "logo-strip",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "Lumiwave",
+    "Company",
+    "Docs",
+    "Changelog",
+    "Pricing",
+    "Sign in",
+    "New · Lumiwave 2.0 is here",
+    "Build data faster",
+    "Lumiwave gives modern teams one calm place to build infrastructure, review changes and move on.",
+    "Start free trial",
+    "Book a demo",
+    "Hexagate",
+    "Zenopulse",
+    "Fenstack",
+    "Velmint",
+    "Pyxloop"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "d85e930791f747c6e7a760cea34ac7a4b485ead6d8a6363a973312af2a4b1f8a",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [],
+  "source": "generated"
+}

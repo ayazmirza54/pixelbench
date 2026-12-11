@@ -1,0 +1,118 @@
+{
+  "id": "PB-004",
+  "title": "Octamint storefront",
+  "category": "landing",
+  "difficulty": 4,
+  "seed": 1004,
+  "split": "public",
+  "template": "landing_storefront",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": null,
+  "states": [],
+  "components": [
+    {
+      "kind": "announcement-bar",
+      "label": null
+    },
+    {
+      "kind": "navbar",
+      "label": null
+    },
+    {
+      "kind": "hero",
+      "label": null
+    },
+    {
+      "kind": "chips",
+      "label": null
+    },
+    {
+      "kind": "product-grid",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "FREE SHIPPING ON ORDERS OVER $150 · 30-DAY RETURNS",
+    "octamint",
+    "Ceramics",
+    "New in",
+    "Footwear",
+    "Bags",
+    "1",
+    "The winter edit, made to last.",
+    "Natural fibres, considered details and pieces you will reach for every day.",
+    "Shop the collection",
+    "Ceramics",
+    "New in",
+    "Footwear",
+    "Bags",
+    "Home",
+    "Outerwear",
+    "Bestsellers",
+    "View all",
+    "New",
+    "Wool Mug Set",
+    "$180.00",
+    "Linen Runner",
+    "$64.00",
+    "Linen Scarf",
+    "$85.00",
+    "Stoneware Scarf",
+    "$180.00",
+    "Leather Cardigan",
+    "$210.00",
+    "Merino Mug Set",
+    "$48.00",
+    "Canvas Overshirt",
+    "$85.00",
+    "Canvas Tote",
+    "$38.00"
+  ],
+  "functional_tests": [],
+  "eval_config": {
+    "html_sha256": "96be77b0ee864a7b741273017cf7bf7410465e0ffebe69d4baf34968aee3e321",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "responsive",
+    "e-commerce"
+  ],
+  "source": "generated"
+}

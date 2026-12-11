@@ -1,0 +1,16 @@
+{
+  "_note": "USD per million tokens. Only entries with a documented source are listed; anything else is 'unknown' and must be configured (Settings or --price-in/--price-out) before a cost-limited run. Verify before publishing results.",
+  "models": {
+    "anthropic/claude-opus-5-5": {"input": 4.0, "output": 20.0, "source": "Anthropic model table, cached 2026-11-03"},
+    "anthropic/claude-sonnet-5-5": {"input": 2.0, "output": 10.0, "source": "Anthropic model table, cached 2026-11-03"},
+    "anthropic/claude-haiku-5-5": {"input": 0.1, "output": 0.5, "source": "Anthropic model table, cached 2026-11-03 (prompts up to 100K tokens)"},
+    "anthropic/claude-fable-5-2": {"input": 8.0, "output": 40.0, "source": "Anthropic model table, cached 2026-11-03"},
+    "anthropic/claude-opus-5": {"input": 5.0, "output": 25.0, "source": "Anthropic model table, cached 2026-11-03"},
+    "anthropic/claude-sonnet-5": {"input": 2.0, "output": 10.0, "source": "Anthropic model table, cached 2026-11-03"},
+    "mock/oracle": {"input": 0.0, "output": 0.0, "source": "mock"},
+    "mock/degraded": {"input": 0.0, "output": 0.0, "source": "mock"},
+    "mock/blank": {"input": 0.0, "output": 0.0, "source": "mock"},
+    "mock/screenshot-cheat": {"input": 0.0, "output": 0.0, "source": "mock"},
+    "mock/text-only": {"input": 0.0, "output": 0.0, "source": "mock"}
+  }
+}

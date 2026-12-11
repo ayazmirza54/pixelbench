@@ -1,0 +1,169 @@
+{
+  "id": "PB-019",
+  "title": "Skill tree",
+  "category": "gaming",
+  "difficulty": 5,
+  "seed": 5004,
+  "split": "public",
+  "template": "game_skilltree",
+  "generator_version": "gen-1.0",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1.0
+    }
+  ],
+  "interaction_description": "Each skill node is a button whose accessible name is the skill name. Clicking a node selects it (white outline) and updates the detail card with the skill name, its tier, its state and its description. Descriptions: Ignite: Restore 38% shield strength for 3 seconds.; Quickstep: Restore 25% cooldown reduction for 4 seconds.; Bulwark: Gain 8% shield strength for 8 seconds.; Anchor: Restore 9% bonus damage for 12 seconds.; Tempest: Gain 13% shield strength for 5 seconds.; Phase: Gain 54% shield strength for 4 seconds.; Focus: Gain 25% bonus damage for 5 seconds.; Mend: Restore 21% bonus damage for 9 seconds.; Overload: Restore 11% shield strength for 11 seconds.; Surge: Restore 37% bonus damage for 9 seconds.; Rally: Gain 41% cooldown reduction for 7 seconds.",
+  "states": [
+    {
+      "name": "last-node",
+      "description": "After clicking the 'Rally' skill node.",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Rally",
+          "role": "button",
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "screenshot": "state-last-node.png"
+    }
+  ],
+  "components": [
+    {
+      "kind": "node-graph",
+      "label": null
+    },
+    {
+      "kind": "connectors",
+      "label": null
+    },
+    {
+      "kind": "skill-node",
+      "label": null
+    },
+    {
+      "kind": "detail-card",
+      "label": null
+    },
+    {
+      "kind": "legend",
+      "label": null
+    }
+  ],
+  "expected_text": [
+    "0/3",
+    "Ignite",
+    "0/3",
+    "Quickstep",
+    "3/3",
+    "Bulwark",
+    "3/3",
+    "Anchor",
+    "2/3",
+    "Tempest",
+    "1/3",
+    "Phase",
+    "2/3",
+    "Focus",
+    "0/3",
+    "Mend",
+    "0/3",
+    "Overload",
+    "0/3",
+    "Surge",
+    "0/3",
+    "Rally",
+    "Lightbearer tree",
+    "2 skill points available",
+    "Tier 1",
+    "Ignite",
+    "Restore 38% shield strength for 3 seconds.",
+    "learned",
+    "Learn skill",
+    "Learned",
+    "Available",
+    "Locked"
+  ],
+  "functional_tests": [
+    {
+      "name": "selecting a node shows its details",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Rally",
+          "role": "button",
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "Gain 41% cooldown reduction for 7 seconds.",
+          "count": null
+        }
+      ]
+    },
+    {
+      "name": "selecting another node updates details",
+      "steps": [
+        {
+          "action": "click",
+          "text": "Phase",
+          "role": "button",
+          "placeholder": null,
+          "value": null
+        }
+      ],
+      "expect": [
+        {
+          "type": "text_visible",
+          "text": "Gain 54% shield strength for 4 seconds.",
+          "count": null
+        },
+        {
+          "type": "text_hidden",
+          "text": "Restore 38% shield strength for 3 seconds.",
+          "count": null
+        }
+      ]
+    }
+  ],
+  "eval_config": {
+    "html_sha256": "fb06d7b1d412297e8ef2d67ae248da2676fc686ba4401abb54bdc8b694461c76",
+    "renderer_env": {
+      "browser": "chromium",
+      "browser_version": "160.0.8195.19",
+      "os": "Windows 11",
+      "python": "3.13.17",
+      "locale": "en-US",
+      "timezone": "UTC",
+      "fixed_time": "2025-01-01T12:00:00Z",
+      "reduced_motion": true,
+      "animations": "frozen",
+      "chromium_args": [
+        "--disable-gpu",
+        "--font-render-hinting=none",
+        "--disable-lcd-text",
+        "--force-color-profile=srgb",
+        "--hide-scrollbars",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-sync",
+        "--no-first-run",
+        "--mute-audio"
+      ],
+      "max_capture_height": 4000
+    }
+  },
+  "tags": [
+    "interactive",
+    "dark",
+    "svg"
+  ],
+  "source": "generated"
+}
