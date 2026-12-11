@@ -59,3 +59,9 @@ def test_auth_error_not_retried(monkeypatch):
     with pytest.raises(ProviderError) as e:
         run(monkeypatch, [{"type": "error", "message": "Not logged in"}], returncode=1)
     assert not e.value.retryable
+
+
+def test_unexplained_exit_is_retryable_and_keeps_evidence(monkeypatch):
+    with pytest.raises(ProviderError) as e:
+        run(monkeypatch, [], returncode=3)
+    assert e.value.retryable and "exited 3" in str(e.value)

@@ -98,8 +98,13 @@ class CodexProvider(Provider):
             elif t == "item.completed" and not text and (ev.get("item") or {}).get("type") == "agent_message":
                 text = ev["item"].get("text") or ""
         if errors or (proc.returncode and not text):
-            msg = "; ".join(errors) or err.decode("utf-8", "replace")[-300:] or f"exit {proc.returncode}"
-            raise ProviderError(msg, kind="infra", retryable=any(s in msg.lower() for s in _RETRYABLE))
+            if errors:
+                msg = "; ".join(errors)
+                retry = any(s in msg.lower() for s in _RETRYABLE)
+            else:  # unexplained exit: keep the evidence and retry, it is usually transient
+                tail = (out.decode("utf-8", "replace")[-200:] + " | " + err.decode("utf-8", "replace")[-200:]).strip()
+                msg, retry = f"codex exited {proc.returncode} without an error event: {tail}", True
+            raise ProviderError(msg, kind="infra", retryable=retry)
         it = usage.get("input_tokens")
         return GenerationResponse(text=text, input_tokens=it, output_tokens=usage.get("output_tokens"), cost_usd=None,
                                   latency_s=lat, provider_model_id=self.cfg.model, raw_finish_reason="completed")
